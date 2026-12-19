@@ -47,16 +47,3 @@ Function descriptions:
 
 	----- Main ----
 	main(argv) Accepts command line arguments (argv). Controls main program flow and prints a default summary before displaying the options menu.
-
-What was learned?
-	
-	Throughout this project, I strengthened my skills in a few key areas:
-		Agentic development: I used my own locally-hosted DeepSeek V4 Flash agent instance using Antirez's DwarfStar4 inference engine (available at https://github.com/antirez/ds4). This was an awesome opportunity to experiment with using real-world agent tools and experiment with bleeding-edge inference engines.
-
-		Python modules: During the development of this project, I came across multiple modules that I previously had no experience with. Specifically, the ones that intrigued me the most were 'ipaddress' for ip parsing, 'collections.Counter' for data analysis, and 'urllib.request' for gathering data from the internet via http requests. The use of these modules greatly sped up development by saving me from the need to write this functionality myself. I will surely use these in future projects.
-
-How is Python applicable to cyber?
-
-	Python is incredibly useful to cybersecurity, mainly due to the numerous ways you can use it. Its data analysis features make things like log analysis, data science, machine learning, etc., incredibly approachable and easy to read. Python can also be used almost like a native scripting language, which can allow you to control or gather information from your local system with relative ease, making cybersecurity/IT tasks such as provisioning, log gathering/analysis, configuration, etc., not too difficult. Finally, it is multi-platform, so any cyber/it tool you design for one system can easily be brought over to any other system with little to no modification whatsoever, which can be useful for large environments where many operating systems and system architectures may be used.
-
-	
