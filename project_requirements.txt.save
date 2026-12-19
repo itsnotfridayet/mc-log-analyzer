@@ -1,0 +1,15 @@
+Task: Write a python script that ingests logs from two servers: a minecraft server and an nginx reverse proxy server. create a command line tool that allows the user to see the most common threat IP addresses and their geolocation using a free online API. the program shoudl correlate ip addresses from the logs as well as show the top hits. 
+
+You are provided with 3 files:
+-2026-10-27-1.log: the minecraft server log file, running off PaperMC backend
+-error.log: Nginx error log for filter denials
+-journalctl_ssh.log: the last 300 lines of the Nginx reverse proxy server's journalctl entry for the ssh service
+
+Please adhere to the following critereia:
+- Functionality			Script runs without crashing, produces expected output, and performs intended purpose
+- Core Concepts			Demonstrates correct use of conditionals, loops, functions, and file I/O
+- Module Use			Uses at least one imported module (standard or third-party, e.g., os, random, datetime)
+- User Interaction		Accepts user input, validates it, and provides appropriate feedback
+- Cybersecurity Relevance	Tool demonstrates applicability to cybersecurity (e.g., threat analysis, automation, audit)
+- Code Organization		Code is modular, readable, includes comments, uses meaningful function names
+- Error Handling		Implements at least one try/except block to handle runtime errors

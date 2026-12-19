@@ -1,0 +1,300 @@
+Dec 09 14:35:01 vnic-2 sshd[153921]: Connection closed by authenticating user root 45.78.235.78 port 46258 [preauth]
+Dec 09 14:38:46 vnic-2 sshd[153928]: Connection closed by authenticating user root 187.194.140.184 port 41950 [preauth]
+Dec 09 14:40:51 vnic-2 sshd[153935]: Invalid user admin from 200.175.61.207 port 54784
+Dec 09 14:40:51 vnic-2 sshd[153935]: Connection closed by invalid user admin 200.175.61.207 port 54784 [preauth]
+Dec 09 14:40:52 vnic-2 sshd[153937]: Invalid user admin from 200.175.61.207 port 34862
+Dec 09 14:40:52 vnic-2 sshd[153937]: Connection closed by invalid user admin 200.175.61.207 port 34862 [preauth]
+Dec 09 14:41:33 vnic-2 sshd[153939]: Invalid user simon from 191.210.70.23 port 55082
+Dec 09 14:41:35 vnic-2 sshd[153939]: Connection closed by invalid user simon 191.210.70.23 port 55082 [preauth]
+Dec 09 14:41:37 vnic-2 sshd[153941]: Invalid user simon from 191.210.70.23 port 59286
+Dec 09 14:41:37 vnic-2 sshd[153941]: Connection closed by invalid user simon 191.210.70.23 port 59286 [preauth]
+Dec 09 14:43:01 vnic-2 sshd[153944]: Connection closed by authenticating user root 204.148.30.38 port 21287 [preauth]
+Dec 09 14:43:02 vnic-2 sshd[153946]: Connection closed by authenticating user root 204.148.30.38 port 27496 [preauth]
+Dec 09 14:43:14 vnic-2 sshd[153948]: Connection closed by authenticating user root 45.78.235.78 port 50638 [preauth]
+Dec 09 14:43:15 vnic-2 sshd[153950]: Connection closed by authenticating user root 45.78.235.78 port 50646 [preauth]
+Dec 09 14:44:33 vnic-2 sshd[153953]: error: kex_protocol_error: type 20 seq 2 [preauth]
+Dec 09 14:44:33 vnic-2 sshd[153953]: error: kex_protocol_error: type 30 seq 3 [preauth]
+Dec 09 14:44:34 vnic-2 sshd[153953]: error: kex_protocol_error: type 20 seq 4 [preauth]
+Dec 09 14:44:34 vnic-2 sshd[153953]: error: kex_protocol_error: type 30 seq 5 [preauth]
+Dec 09 14:44:36 vnic-2 sshd[153953]: error: kex_protocol_error: type 20 seq 6 [preauth]
+Dec 09 14:44:36 vnic-2 sshd[153953]: error: kex_protocol_error: type 30 seq 7 [preauth]
+Dec 09 14:49:04 vnic-2 sshd[153960]: Connection closed by authenticating user root 187.194.140.184 port 45956 [preauth]
+Dec 09 14:49:04 vnic-2 sshd[153962]: Connection closed by authenticating user root 187.194.140.184 port 46032 [preauth]
+Dec 09 14:50:17 vnic-2 sshd[153966]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 09 14:50:17 vnic-2 sshd[153966]: Connection reset by 47.74.51.79 port 21084
+Dec 09 14:50:18 vnic-2 sshd[153969]: Invalid user  from 47.74.51.79 port 21098
+Dec 09 14:50:18 vnic-2 sshd[153969]: Connection closed by invalid user  47.74.51.79 port 21098 [preauth]
+Dec 09 14:51:21 vnic-2 sshd[153971]: Connection closed by authenticating user root 204.148.30.38 port 59037 [preauth]
+Dec 09 14:51:21 vnic-2 sshd[153973]: Connection closed by authenticating user root 204.148.30.38 port 19112 [preauth]
+Dec 09 14:51:27 vnic-2 sshd[153976]: Connection closed by authenticating user root 45.78.235.78 port 45810 [preauth]
+Dec 09 14:51:28 vnic-2 sshd[153983]: Connection closed by authenticating user root 45.78.235.78 port 45814 [preauth]
+Dec 09 14:52:29 vnic-2 sshd[153985]: Invalid user deamon from 200.175.61.207 port 57212
+Dec 09 14:52:29 vnic-2 sshd[153985]: Connection closed by invalid user deamon 200.175.61.207 port 57212 [preauth]
+Dec 09 14:52:31 vnic-2 sshd[153987]: Invalid user deamon from 200.175.61.207 port 57216
+Dec 09 14:52:31 vnic-2 sshd[153987]: Connection closed by invalid user deamon 200.175.61.207 port 57216 [preauth]
+Dec 09 14:55:32 vnic-2 sshd[153995]: Connection closed by authenticating user root 191.210.70.23 port 56505 [preauth]
+Dec 09 14:55:41 vnic-2 sshd[153997]: Connection closed by 191.210.70.23 port 57163 [preauth]
+Dec 09 14:56:25 vnic-2 sshd[153999]: Invalid user admin from 193.46.255.86 port 37434
+Dec 09 14:56:25 vnic-2 sshd[153999]: Connection closed by invalid user admin 193.46.255.86 port 37434 [preauth]
+Dec 09 14:58:15 vnic-2 sshd[154002]: Invalid user seekcy from 210.61.148.26 port 58606
+Dec 09 14:58:15 vnic-2 sshd[154002]: Connection closed by invalid user seekcy 210.61.148.26 port 58606 [preauth]
+Dec 09 14:58:19 vnic-2 sshd[154004]: Invalid user seekcy from 210.61.148.26 port 58616
+Dec 09 14:58:19 vnic-2 sshd[154004]: Connection closed by invalid user seekcy 210.61.148.26 port 58616 [preauth]
+Dec 09 14:59:32 vnic-2 sshd[154006]: Connection closed by authenticating user root 187.194.140.184 port 50320 [preauth]
+Dec 09 14:59:32 vnic-2 sshd[154008]: Connection closed by authenticating user root 187.194.140.184 port 50641 [preauth]
+Dec 09 14:59:39 vnic-2 sshd[154011]: Connection closed by authenticating user root 204.148.30.38 port 48173 [preauth]
+Dec 09 14:59:39 vnic-2 sshd[154015]: Connection closed by authenticating user root 204.148.30.38 port 17448 [preauth]
+Dec 09 14:59:40 vnic-2 sshd[154013]: Connection closed by authenticating user root 45.78.235.78 port 35900 [preauth]
+Dec 09 14:59:41 vnic-2 sshd[154017]: Connection closed by authenticating user root 45.78.235.78 port 35912 [preauth]
+Dec 09 15:03:49 vnic-2 sshd[154025]: Invalid user manager from 200.175.61.207 port 52296
+Dec 09 15:03:49 vnic-2 sshd[154025]: Connection closed by invalid user manager 200.175.61.207 port 52296 [preauth]
+Dec 09 15:03:50 vnic-2 sshd[154027]: Invalid user manager from 200.175.61.207 port 52308
+Dec 09 15:03:50 vnic-2 sshd[154027]: Connection closed by invalid user manager 200.175.61.207 port 52308 [preauth]
+Dec 09 15:07:54 vnic-2 sshd[154033]: Connection closed by authenticating user root 45.78.235.78 port 36326 [preauth]
+Dec 09 15:07:54 vnic-2 sshd[154035]: Connection closed by authenticating user root 204.148.30.38 port 62171 [preauth]
+Dec 09 15:07:55 vnic-2 sshd[154039]: Connection closed by authenticating user root 204.148.30.38 port 65385 [preauth]
+Dec 09 15:07:55 vnic-2 sshd[154037]: Connection closed by authenticating user root 45.78.235.78 port 36334 [preauth]
+Dec 09 15:08:09 vnic-2 sshd[154041]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 09 15:08:09 vnic-2 sshd[154041]: Connection reset by 69.5.169.87 port 20205
+Dec 09 15:10:01 vnic-2 sshd[154045]: Connection closed by authenticating user root 191.210.70.23 port 55882 [preauth]
+Dec 09 15:10:02 vnic-2 sshd[154049]: Connection closed by authenticating user root 187.194.140.184 port 55569 [preauth]
+Dec 09 15:10:03 vnic-2 sshd[154051]: Connection closed by authenticating user root 187.194.140.184 port 55659 [preauth]
+Dec 09 15:10:05 vnic-2 sshd[154053]: Connection closed by authenticating user root 191.210.70.23 port 58394 [preauth]
+Dec 09 15:12:20 vnic-2 sshd[154058]: Invalid user claude from 210.61.148.26 port 38380
+Dec 09 15:12:20 vnic-2 sshd[154058]: Connection closed by invalid user claude 210.61.148.26 port 38380 [preauth]
+Dec 09 15:12:21 vnic-2 sshd[154060]: Invalid user claude from 210.61.148.26 port 38388
+Dec 09 15:12:21 vnic-2 sshd[154060]: Connection closed by invalid user claude 210.61.148.26 port 38388 [preauth]
+Dec 09 15:14:43 vnic-2 sshd[154064]: Invalid user foundry from 200.175.61.207 port 60542
+Dec 09 15:14:43 vnic-2 sshd[154064]: Connection closed by invalid user foundry 200.175.61.207 port 60542 [preauth]
+Dec 09 15:14:44 vnic-2 sshd[154066]: Invalid user foundry from 200.175.61.207 port 60552
+Dec 09 15:14:45 vnic-2 sshd[154066]: Connection closed by invalid user foundry 200.175.61.207 port 60552 [preauth]
+Dec 09 15:16:09 vnic-2 sshd[154072]: Connection closed by authenticating user root 45.78.235.78 port 37768 [preauth]
+Dec 09 15:16:10 vnic-2 sshd[154074]: Connection closed by authenticating user root 45.78.235.78 port 37782 [preauth]
+Dec 09 15:16:13 vnic-2 sshd[154076]: Connection closed by authenticating user root 204.148.30.38 port 23469 [preauth]
+Dec 09 15:16:13 vnic-2 sshd[154078]: Connection closed by authenticating user root 204.148.30.38 port 47741 [preauth]
+Dec 09 15:19:57 vnic-2 sshd[154086]: Connection closed by 92.118.39.64 port 34814
+Dec 09 15:20:32 vnic-2 sshd[154089]: Connection closed by authenticating user root 187.194.140.184 port 60480 [preauth]
+Dec 09 15:20:33 vnic-2 sshd[154091]: Connection closed by authenticating user root 187.194.140.184 port 60567 [preauth]
+Dec 09 15:23:08 vnic-2 sshd[154094]: Connection closed by authenticating user root 62.150.237.107 port 34276 [preauth]
+Dec 09 15:24:20 vnic-2 sshd[154097]: Connection closed by authenticating user root 45.78.235.78 port 42834 [preauth]
+Dec 09 15:24:22 vnic-2 sshd[154099]: Connection closed by authenticating user root 45.78.235.78 port 42836 [preauth]
+Dec 09 15:24:29 vnic-2 sshd[154103]: Connection closed by authenticating user root 204.148.30.38 port 43407 [preauth]
+Dec 09 15:24:29 vnic-2 sshd[154101]: Invalid user sit from 191.210.70.23 port 54759
+Dec 09 15:24:29 vnic-2 sshd[154105]: Connection closed by authenticating user root 204.148.30.38 port 39280 [preauth]
+Dec 09 15:24:29 vnic-2 sshd[154101]: Connection closed by invalid user sit 191.210.70.23 port 54759 [preauth]
+Dec 09 15:24:34 vnic-2 sshd[154107]: Invalid user sit from 191.210.70.23 port 55460
+Dec 09 15:24:34 vnic-2 sshd[154107]: Connection closed by invalid user sit 191.210.70.23 port 55460 [preauth]
+Dec 09 15:26:05 vnic-2 sshd[154113]: Invalid user tanya from 210.61.148.26 port 45520
+Dec 09 15:26:05 vnic-2 sshd[154113]: Connection closed by invalid user tanya 210.61.148.26 port 45520 [preauth]
+Dec 09 15:26:10 vnic-2 sshd[154115]: Invalid user simon from 200.175.61.207 port 36442
+Dec 09 15:26:10 vnic-2 sshd[154115]: Connection closed by invalid user simon 200.175.61.207 port 36442 [preauth]
+Dec 09 15:31:03 vnic-2 sshd[154124]: Connection closed by authenticating user root 187.194.140.184 port 36586 [preauth]
+Dec 09 15:31:03 vnic-2 sshd[154126]: Connection closed by authenticating user root 187.194.140.184 port 37357 [preauth]
+Dec 09 15:32:32 vnic-2 sshd[154129]: Connection closed by authenticating user root 45.78.235.78 port 38992 [preauth]
+Dec 09 15:32:33 vnic-2 sshd[154131]: Connection closed by authenticating user root 45.78.235.78 port 39006 [preauth]
+Dec 09 15:32:48 vnic-2 sshd[154133]: Connection closed by authenticating user root 204.148.30.38 port 48991 [preauth]
+Dec 09 15:32:49 vnic-2 sshd[154135]: Connection closed by authenticating user root 204.148.30.38 port 49523 [preauth]
+Dec 09 15:36:31 vnic-2 sshd[154162]: Connection closed by authenticating user ubuntu 200.175.61.207 port 59270 [preauth]
+Dec 09 15:36:32 vnic-2 sshd[154164]: Connection closed by authenticating user ubuntu 200.175.61.207 port 59278 [preauth]
+Dec 09 15:38:33 vnic-2 sshd[154166]: Invalid user alex from 191.210.70.23 port 51571
+Dec 09 15:38:34 vnic-2 sshd[154166]: Connection closed by invalid user alex 191.210.70.23 port 51571 [preauth]
+Dec 09 15:38:35 vnic-2 sshd[154168]: Invalid user alex from 191.210.70.23 port 53035
+Dec 09 15:38:38 vnic-2 sshd[154168]: Connection closed by invalid user alex 191.210.70.23 port 53035 [preauth]
+Dec 09 15:39:58 vnic-2 sshd[154173]: Invalid user vlad from 210.61.148.26 port 48434
+Dec 09 15:39:58 vnic-2 sshd[154173]: Connection closed by invalid user vlad 210.61.148.26 port 48434 [preauth]
+Dec 09 15:40:00 vnic-2 sshd[154175]: Invalid user vlad from 210.61.148.26 port 48438
+Dec 09 15:40:00 vnic-2 sshd[154175]: Connection closed by invalid user vlad 210.61.148.26 port 48438 [preauth]
+Dec 09 15:40:43 vnic-2 sshd[154179]: Connection closed by authenticating user root 45.78.235.78 port 50618 [preauth]
+Dec 09 15:40:44 vnic-2 sshd[154181]: Connection closed by authenticating user root 45.78.235.78 port 50630 [preauth]
+Dec 09 15:41:07 vnic-2 sshd[154183]: Connection closed by authenticating user root 204.148.30.38 port 48221 [preauth]
+Dec 09 15:41:07 vnic-2 sshd[154185]: Connection closed by authenticating user root 204.148.30.38 port 55298 [preauth]
+Dec 09 15:41:25 vnic-2 sshd[154187]: Connection closed by authenticating user root 187.194.140.184 port 40324 [preauth]
+Dec 09 15:41:26 vnic-2 sshd[154189]: Connection closed by authenticating user root 187.194.140.184 port 40402 [preauth]
+Dec 09 15:42:08 vnic-2 sshd[154193]: Invalid user lizet from 2.57.121.112 port 42924
+Dec 09 15:42:08 vnic-2 sshd[154193]: Connection closed by invalid user lizet 2.57.121.112 port 42924 [preauth]
+Dec 09 15:47:18 vnic-2 sshd[154200]: Invalid user ger from 200.175.61.207 port 39854
+Dec 09 15:47:18 vnic-2 sshd[154200]: Connection closed by invalid user ger 200.175.61.207 port 39854 [preauth]
+Dec 09 15:47:19 vnic-2 sshd[154202]: Invalid user ger from 200.175.61.207 port 39864
+Dec 09 15:47:20 vnic-2 sshd[154202]: Connection closed by invalid user ger 200.175.61.207 port 39864 [preauth]
+Dec 09 15:48:55 vnic-2 sshd[154205]: Connection closed by authenticating user root 45.78.235.78 port 48660 [preauth]
+Dec 09 15:48:56 vnic-2 sshd[154207]: Connection closed by authenticating user root 45.78.235.78 port 48664 [preauth]
+Dec 09 15:49:26 vnic-2 sshd[154209]: Connection closed by authenticating user root 204.148.30.38 port 54683 [preauth]
+Dec 09 15:49:27 vnic-2 sshd[154211]: Connection closed by authenticating user root 204.148.30.38 port 63485 [preauth]
+Dec 09 15:51:52 vnic-2 sshd[154219]: Connection closed by authenticating user root 187.194.140.184 port 44370 [preauth]
+Dec 09 15:51:56 vnic-2 sshd[154221]: Connection closed by authenticating user root 187.194.140.184 port 44714 [preauth]
+Dec 09 15:52:17 vnic-2 sshd[154223]: Invalid user user1 from 191.210.70.23 port 45742
+Dec 09 15:52:17 vnic-2 sshd[154223]: Connection closed by invalid user user1 191.210.70.23 port 45742 [preauth]
+Dec 09 15:52:22 vnic-2 sshd[154226]: Invalid user user1 from 191.210.70.23 port 46575
+Dec 09 15:52:24 vnic-2 sshd[154226]: Connection closed by invalid user user1 191.210.70.23 port 46575 [preauth]
+Dec 09 15:53:54 vnic-2 sshd[154229]: Invalid user administrador from 210.61.148.26 port 50346
+Dec 09 15:53:54 vnic-2 sshd[154229]: Connection closed by invalid user administrador 210.61.148.26 port 50346 [preauth]
+Dec 09 15:53:55 vnic-2 sshd[154231]: Invalid user administrador from 210.61.148.26 port 50352
+Dec 09 15:53:55 vnic-2 sshd[154231]: Connection closed by invalid user administrador 210.61.148.26 port 50352 [preauth]
+Dec 09 15:57:10 vnic-2 sshd[154243]: Connection closed by authenticating user root 45.78.235.78 port 42690 [preauth]
+Dec 09 15:57:11 vnic-2 sshd[154245]: Connection closed by authenticating user root 45.78.235.78 port 42706 [preauth]
+Dec 09 15:57:31 vnic-2 sshd[154248]: Connection closed by authenticating user root 204.148.30.38 port 62367 [preauth]
+Dec 09 15:57:31 vnic-2 sshd[154250]: Connection closed by authenticating user root 204.148.30.38 port 24146 [preauth]
+Dec 09 15:58:19 vnic-2 sshd[154252]: Invalid user smbuser from 200.175.61.207 port 53386
+Dec 09 15:58:19 vnic-2 sshd[154252]: Connection closed by invalid user smbuser 200.175.61.207 port 53386 [preauth]
+Dec 09 16:02:21 vnic-2 sshd[154260]: Connection closed by authenticating user root 187.194.140.184 port 48748 [preauth]
+Dec 09 16:02:22 vnic-2 sshd[154262]: Connection closed by authenticating user root 187.194.140.184 port 48834 [preauth]
+Dec 09 16:03:43 vnic-2 sshd[154300]: Invalid user elasticsearch from 170.106.64.165 port 40290
+Dec 09 16:03:43 vnic-2 sshd[154300]: Connection closed by invalid user elasticsearch 170.106.64.165 port 40290 [preauth]
+Dec 09 16:03:43 vnic-2 sshd[154302]: Invalid user elasticsearch from 170.106.64.165 port 40442
+Dec 09 16:03:43 vnic-2 sshd[154302]: Connection closed by invalid user elasticsearch 170.106.64.165 port 40442 [preauth]
+Dec 09 16:03:43 vnic-2 sshd[154304]: Invalid user elasticsearch from 170.106.64.165 port 40500
+Dec 09 16:03:43 vnic-2 sshd[154304]: Connection closed by invalid user elasticsearch 170.106.64.165 port 40500 [preauth]
+Dec 09 16:05:53 vnic-2 sshd[154318]: Connection closed by authenticating user root 204.148.30.38 port 33408 [preauth]
+Dec 09 16:05:54 vnic-2 sshd[154320]: Connection closed by authenticating user root 204.148.30.38 port 31431 [preauth]
+Dec 09 16:06:10 vnic-2 sshd[154322]: Invalid user user1 from 191.210.70.23 port 38971
+Dec 09 16:06:10 vnic-2 sshd[154322]: Connection closed by invalid user user1 191.210.70.23 port 38971 [preauth]
+Dec 09 16:06:11 vnic-2 sshd[154324]: Invalid user user1 from 191.210.70.23 port 40730
+Dec 09 16:06:13 vnic-2 sshd[154324]: Connection closed by invalid user user1 191.210.70.23 port 40730 [preauth]
+Dec 09 16:08:29 vnic-2 sshd[154328]: Invalid user claude from 200.175.61.207 port 43448
+Dec 09 16:08:29 vnic-2 sshd[154328]: Connection closed by invalid user claude 200.175.61.207 port 43448 [preauth]
+Dec 09 16:08:30 vnic-2 sshd[154330]: Invalid user claude from 200.175.61.207 port 43462
+Dec 09 16:08:30 vnic-2 sshd[154330]: Connection closed by invalid user claude 200.175.61.207 port 43462 [preauth]
+Dec 09 16:09:05 vnic-2 sshd[154334]: Invalid user zxy from 223.104.43.24 port 44100
+Dec 09 16:09:05 vnic-2 sshd[154334]: Received disconnect from 223.104.43.24 port 44100:11: Bye Bye [preauth]
+Dec 09 16:09:05 vnic-2 sshd[154334]: Disconnected from invalid user zxy 223.104.43.24 port 44100 [preauth]
+Dec 09 16:13:01 vnic-2 sshd[154341]: Connection closed by authenticating user root 187.194.140.184 port 52047 [preauth]
+Dec 09 16:13:03 vnic-2 sshd[154343]: Connection closed by authenticating user root 187.194.140.184 port 55614 [preauth]
+Dec 09 16:13:46 vnic-2 sshd[154346]: Invalid user admin from 193.46.255.86 port 51100
+Dec 09 16:13:47 vnic-2 sshd[154346]: Connection closed by invalid user admin 193.46.255.86 port 51100 [preauth]
+Dec 09 16:14:02 vnic-2 sshd[154348]: Invalid user admin from 43.133.38.224 port 40478
+Dec 09 16:14:02 vnic-2 sshd[154348]: Connection closed by invalid user admin 43.133.38.224 port 40478 [preauth]
+Dec 09 16:14:03 vnic-2 sshd[154350]: Invalid user admin from 43.133.38.224 port 41072
+Dec 09 16:14:03 vnic-2 sshd[154350]: Connection closed by invalid user admin 43.133.38.224 port 41072 [preauth]
+Dec 09 16:14:04 vnic-2 sshd[154352]: Invalid user admin from 43.133.38.224 port 41544
+Dec 09 16:14:04 vnic-2 sshd[154352]: Connection closed by invalid user admin 43.133.38.224 port 41544 [preauth]
+Dec 09 16:14:14 vnic-2 sshd[154356]: Connection closed by authenticating user root 204.148.30.38 port 61228 [preauth]
+Dec 09 16:14:14 vnic-2 sshd[154358]: Connection closed by authenticating user root 204.148.30.38 port 22675 [preauth]
+Dec 09 16:14:23 vnic-2 sshd[154361]: Invalid user sepehr from 223.104.43.24 port 44101
+Dec 09 16:14:23 vnic-2 sshd[154361]: Received disconnect from 223.104.43.24 port 44101:11: Bye Bye [preauth]
+Dec 09 16:14:23 vnic-2 sshd[154361]: Disconnected from invalid user sepehr 223.104.43.24 port 44101 [preauth]
+Dec 09 16:15:05 vnic-2 sshd[154366]: Invalid user dev from 65.254.93.170 port 56446
+Dec 09 16:15:05 vnic-2 sshd[154366]: Connection closed by invalid user dev 65.254.93.170 port 56446 [preauth]
+Dec 09 16:15:06 vnic-2 sshd[154368]: Invalid user dev from 65.254.93.170 port 56624
+Dec 09 16:15:06 vnic-2 sshd[154368]: Connection closed by invalid user dev 65.254.93.170 port 56624 [preauth]
+Dec 09 16:15:06 vnic-2 sshd[154370]: Invalid user dev from 65.254.93.170 port 56896
+Dec 09 16:15:07 vnic-2 sshd[154370]: Connection closed by invalid user dev 65.254.93.170 port 56896 [preauth]
+Dec 09 16:18:21 vnic-2 sshd[154485]: Invalid user tunnel from 223.104.43.24 port 44102
+Dec 09 16:18:21 vnic-2 sshd[154485]: Received disconnect from 223.104.43.24 port 44102:11: Bye Bye [preauth]
+Dec 09 16:18:21 vnic-2 sshd[154485]: Disconnected from invalid user tunnel 223.104.43.24 port 44102 [preauth]
+Dec 09 16:20:10 vnic-2 sshd[154492]: Invalid user user001 from 191.210.70.23 port 59461
+Dec 09 16:20:10 vnic-2 sshd[154492]: Connection closed by invalid user user001 191.210.70.23 port 59461 [preauth]
+Dec 09 16:20:11 vnic-2 sshd[154496]: Invalid user user001 from 191.210.70.23 port 60407
+Dec 09 16:20:12 vnic-2 sshd[154496]: Connection closed by invalid user user001 191.210.70.23 port 60407 [preauth]
+Dec 09 16:22:33 vnic-2 sshd[154500]: Connection closed by authenticating user root 204.148.30.38 port 47233 [preauth]
+Dec 09 16:22:34 vnic-2 sshd[154502]: Connection closed by authenticating user root 204.148.30.38 port 42742 [preauth]
+Dec 09 16:23:13 vnic-2 sshd[154504]: Connection closed by authenticating user root 187.194.140.184 port 55696 [preauth]
+Dec 09 16:23:16 vnic-2 sshd[154506]: Connection closed by authenticating user root 187.194.140.184 port 55801 [preauth]
+Dec 09 16:30:52 vnic-2 sshd[154521]: Connection closed by authenticating user root 204.148.30.38 port 29663 [preauth]
+Dec 09 16:30:52 vnic-2 sshd[154523]: Connection closed by authenticating user root 204.148.30.38 port 32613 [preauth]
+Dec 09 16:33:43 vnic-2 sshd[154526]: Connection closed by authenticating user root 187.194.140.184 port 59664 [preauth]
+Dec 09 16:34:06 vnic-2 sshd[154528]: Invalid user castle from 191.210.70.23 port 49737
+Dec 09 16:34:06 vnic-2 sshd[154528]: Connection closed by invalid user castle 191.210.70.23 port 49737 [preauth]
+Dec 09 16:34:12 vnic-2 sshd[154546]: Invalid user castle from 191.210.70.23 port 52071
+Dec 09 16:34:12 vnic-2 sshd[154546]: Connection closed by invalid user castle 191.210.70.23 port 52071 [preauth]
+Dec 09 16:36:53 vnic-2 sshd[154556]: Invalid user user from 40.83.182.122 port 51354
+Dec 09 16:36:53 vnic-2 sshd[154556]: Connection closed by invalid user user 40.83.182.122 port 51354 [preauth]
+Dec 09 16:36:53 vnic-2 sshd[154558]: Invalid user user from 40.83.182.122 port 51362
+Dec 09 16:36:53 vnic-2 sshd[154558]: Connection closed by invalid user user 40.83.182.122 port 51362 [preauth]
+Dec 09 16:39:03 vnic-2 sshd[154562]: Connection closed by authenticating user root 204.148.30.38 port 21238 [preauth]
+Dec 09 16:39:03 vnic-2 sshd[154564]: Connection closed by authenticating user root 204.148.30.38 port 55769 [preauth]
+Dec 09 16:44:09 vnic-2 sshd[154572]: Connection closed by authenticating user root 187.194.140.184 port 35559 [preauth]
+Dec 09 16:44:09 vnic-2 sshd[154574]: Connection closed by authenticating user root 187.194.140.184 port 35642 [preauth]
+Dec 09 16:44:11 vnic-2 sshd[154576]: Invalid user superset from 103.89.136.111 port 34256
+Dec 09 16:44:11 vnic-2 sshd[154576]: Connection closed by invalid user superset 103.89.136.111 port 34256 [preauth]
+Dec 09 16:44:12 vnic-2 sshd[154578]: Invalid user superset from 103.89.136.111 port 34982
+Dec 09 16:44:12 vnic-2 sshd[154578]: Connection closed by invalid user superset 103.89.136.111 port 34982 [preauth]
+Dec 09 16:44:14 vnic-2 sshd[154580]: Invalid user superset from 103.89.136.111 port 34996
+Dec 09 16:44:14 vnic-2 sshd[154580]: Connection closed by invalid user superset 103.89.136.111 port 34996 [preauth]
+Dec 09 16:46:40 vnic-2 sshd[154589]: Connection closed by authenticating user root 40.83.182.122 port 49884 [preauth]
+Dec 09 16:46:40 vnic-2 sshd[154591]: Connection closed by authenticating user root 40.83.182.122 port 49886 [preauth]
+Dec 09 16:47:08 vnic-2 sshd[154593]: Connection closed by authenticating user root 204.148.30.38 port 38507 [preauth]
+Dec 09 16:47:08 vnic-2 sshd[154595]: Connection closed by authenticating user root 204.148.30.38 port 22227 [preauth]
+Dec 09 16:47:37 vnic-2 sshd[154597]: Invalid user user from 191.210.70.23 port 38940
+Dec 09 16:47:38 vnic-2 sshd[154597]: Connection closed by invalid user user 191.210.70.23 port 38940 [preauth]
+Dec 09 16:47:41 vnic-2 sshd[154599]: Invalid user user from 191.210.70.23 port 40488
+Dec 09 16:47:43 vnic-2 sshd[154599]: Connection closed by invalid user user 191.210.70.23 port 40488 [preauth]
+Dec 09 16:51:27 vnic-2 sshd[154609]: error: maximum authentication attempts exceeded for root from 14.39.98.42 port 50898 ssh2 [preauth]
+Dec 09 16:51:27 vnic-2 sshd[154609]: Disconnecting authenticating user root 14.39.98.42 port 50898: Too many authentication failures [preauth]
+Dec 09 16:51:31 vnic-2 sshd[154611]: error: maximum authentication attempts exceeded for root from 14.39.98.42 port 51294 ssh2 [preauth]
+Dec 09 16:51:31 vnic-2 sshd[154611]: Disconnecting authenticating user root 14.39.98.42 port 51294: Too many authentication failures [preauth]
+Dec 09 16:51:40 vnic-2 sshd[154613]: error: maximum authentication attempts exceeded for root from 14.39.98.42 port 51750 ssh2 [preauth]
+Dec 09 16:51:40 vnic-2 sshd[154613]: Disconnecting authenticating user root 14.39.98.42 port 51750: Too many authentication failures [preauth]
+Dec 09 16:54:38 vnic-2 sshd[154619]: Connection closed by authenticating user root 187.194.140.184 port 40027 [preauth]
+Dec 09 16:55:14 vnic-2 sshd[154624]: Connection closed by authenticating user root 204.148.30.38 port 25496 [preauth]
+Dec 09 16:55:14 vnic-2 sshd[154626]: Connection closed by authenticating user root 204.148.30.38 port 56429 [preauth]
+Dec 09 16:56:14 vnic-2 sshd[154630]: Invalid user user from 40.83.182.122 port 35468
+Dec 09 16:56:14 vnic-2 sshd[154630]: Connection closed by invalid user user 40.83.182.122 port 35468 [preauth]
+Dec 09 16:56:14 vnic-2 sshd[154632]: Invalid user user from 40.83.182.122 port 35480
+Dec 09 16:56:14 vnic-2 sshd[154632]: Connection closed by invalid user user 40.83.182.122 port 35480 [preauth]
+Dec 09 16:57:20 vnic-2 sshd[154636]: Connection reset by 147.185.132.27 port 57380 [preauth]
+Dec 09 17:01:10 vnic-2 sshd[154643]: Invalid user victor from 191.210.70.23 port 54360
+Dec 09 17:01:10 vnic-2 sshd[154643]: Connection closed by invalid user victor 191.210.70.23 port 54360 [preauth]
+Dec 09 17:01:12 vnic-2 sshd[154645]: Invalid user victor from 191.210.70.23 port 57813
+Dec 09 17:01:13 vnic-2 sshd[154645]: Connection closed by invalid user victor 191.210.70.23 port 57813 [preauth]
+Dec 09 17:03:13 vnic-2 sshd[154649]: Connection closed by 102.66.187.202 port 40494
+Dec 09 17:03:27 vnic-2 sshd[154650]: Connection closed by authenticating user root 204.148.30.38 port 34233 [preauth]
+Dec 09 17:03:27 vnic-2 sshd[154652]: Connection closed by authenticating user root 204.148.30.38 port 49316 [preauth]
+Dec 09 17:03:34 vnic-2 sshd[154654]: Connection closed by 102.66.187.202 port 59616
+Dec 09 17:05:08 vnic-2 sshd[154658]: Connection closed by authenticating user root 187.194.140.184 port 44535 [preauth]
+Dec 09 17:05:08 vnic-2 sshd[154660]: Connection closed by authenticating user root 187.194.140.184 port 44613 [preauth]
+Dec 09 17:06:06 vnic-2 sshd[154662]: Invalid user work from 40.83.182.122 port 49300
+Dec 09 17:06:06 vnic-2 sshd[154662]: Connection closed by invalid user work 40.83.182.122 port 49300 [preauth]
+Dec 09 17:06:06 vnic-2 sshd[154664]: Invalid user work from 40.83.182.122 port 49312
+Dec 09 17:06:06 vnic-2 sshd[154664]: Connection closed by invalid user work 40.83.182.122 port 49312 [preauth]
+Dec 09 17:07:24 vnic-2 sshd[154668]: Invalid user  from 194.187.179.250 port 5018
+Dec 09 17:07:24 vnic-2 sshd[154668]: Connection closed by invalid user  194.187.179.250 port 5018 [preauth]
+Dec 09 17:08:10 vnic-2 sshd[154672]: Invalid user lucinda from 2.57.121.112 port 56116
+Dec 09 17:08:10 vnic-2 sshd[154672]: Connection closed by invalid user lucinda 2.57.121.112 port 56116 [preauth]
+Dec 09 17:09:55 vnic-2 sshd[154676]: Connection closed by 92.118.39.49 port 52534
+Dec 09 17:11:45 vnic-2 sshd[154680]: Connection closed by authenticating user root 204.148.30.38 port 36330 [preauth]
+Dec 09 17:11:46 vnic-2 sshd[154682]: Connection closed by authenticating user root 204.148.30.38 port 57626 [preauth]
+Dec 09 17:14:34 vnic-2 sshd[154685]: Invalid user sysadmin from 191.210.70.23 port 40069
+Dec 09 17:14:36 vnic-2 sshd[154687]: Invalid user sysadmin from 191.210.70.23 port 44455
+Dec 09 17:14:36 vnic-2 sshd[154687]: Connection closed by invalid user sysadmin 191.210.70.23 port 44455 [preauth]
+Dec 09 17:14:44 vnic-2 sshd[154685]: Connection closed by invalid user sysadmin 191.210.70.23 port 40069 [preauth]
+Dec 09 17:15:37 vnic-2 sshd[154693]: Connection closed by authenticating user root 187.194.140.184 port 49189 [preauth]
+Dec 09 17:15:38 vnic-2 sshd[154695]: Connection closed by authenticating user root 187.194.140.184 port 49268 [preauth]
+Dec 09 17:17:06 vnic-2 sshd[154701]: Connection closed by 192.248.150.180 port 46160 [preauth]
+Dec 09 17:20:03 vnic-2 sshd[154706]: Connection closed by authenticating user root 204.148.30.38 port 27076 [preauth]
+Dec 09 17:20:04 vnic-2 sshd[154711]: Connection closed by authenticating user root 204.148.30.38 port 50943 [preauth]
+Dec 09 17:26:18 vnic-2 sshd[154718]: Connection closed by authenticating user root 187.194.140.184 port 53918 [preauth]
+Dec 09 17:26:18 vnic-2 sshd[154720]: Connection closed by authenticating user root 187.194.140.184 port 55684 [preauth]
+Dec 09 17:27:51 vnic-2 sshd[154722]: Invalid user samer from 191.210.70.23 port 52594
+Dec 09 17:27:53 vnic-2 sshd[154722]: Connection closed by invalid user samer 191.210.70.23 port 52594 [preauth]
+Dec 09 17:27:55 vnic-2 sshd[154724]: Invalid user samer from 191.210.70.23 port 56114
+Dec 09 17:27:55 vnic-2 sshd[154724]: Connection closed by invalid user samer 191.210.70.23 port 56114 [preauth]
+Dec 09 17:28:22 vnic-2 sshd[154727]: Connection closed by authenticating user root 204.148.30.38 port 32294 [preauth]
+Dec 09 17:28:22 vnic-2 sshd[154731]: Connection closed by authenticating user root 204.148.30.38 port 34398 [preauth]
+Dec 09 17:29:01 vnic-2 sshd[154733]: Invalid user oracle from 60.214.154.254 port 57490
+Dec 09 17:29:01 vnic-2 sshd[154733]: Connection closed by invalid user oracle 60.214.154.254 port 57490 [preauth]
+Dec 09 17:29:59 vnic-2 sshd[154736]: Invalid user user from 193.46.255.86 port 25744
+Dec 09 17:29:59 vnic-2 sshd[154736]: Connection closed by invalid user user 193.46.255.86 port 25744 [preauth]
+Dec 09 17:30:07 vnic-2 sshd[154738]: Invalid user core from 5.89.75.194 port 34468
+Dec 09 17:30:07 vnic-2 sshd[154738]: Connection closed by invalid user core 5.89.75.194 port 34468 [preauth]
+Dec 09 17:36:15 vnic-2 sshd[154769]: Connection closed by authenticating user ubuntu 24.119.96.128 port 57158 [preauth]
+Dec 09 17:36:40 vnic-2 sshd[154771]: Connection closed by authenticating user root 187.194.140.184 port 58161 [preauth]
+Dec 09 17:36:41 vnic-2 sshd[154773]: Connection closed by authenticating user root 204.148.30.38 port 45195 [preauth]
+Dec 09 17:36:41 vnic-2 sshd[154775]: Connection closed by authenticating user root 187.194.140.184 port 58258 [preauth]
+Dec 09 17:36:41 vnic-2 sshd[154777]: Connection closed by authenticating user root 204.148.30.38 port 52710 [preauth]
+Dec 09 17:38:23 vnic-2 sshd[154780]: Accepted publickey for ubuntu from 24.119.96.128 port 57161 ssh2: RSA SHA256:rwQNk03Bti0NR1kqdrky+ePwJzgnR0WNifDx8BZCizA
+Dec 09 17:38:23 vnic-2 sshd[154780]: pam_unix(sshd:session): session opened for user ubuntu(uid=1001) by ubuntu(uid=0)
+Dec 09 17:41:10 vnic-2 sshd[154976]: Invalid user wzx from 154.83.17.226 port 46304
+Dec 09 17:41:10 vnic-2 sshd[154976]: Connection closed by invalid user wzx 154.83.17.226 port 46304 [preauth]
+Dec 09 17:41:32 vnic-2 sshd[154980]: Invalid user usuario from 191.210.70.23 port 37346
+Dec 09 17:41:33 vnic-2 sshd[154980]: Connection closed by invalid user usuario 191.210.70.23 port 37346 [preauth]
+Dec 09 17:41:41 vnic-2 sshd[154983]: Connection closed by 191.210.70.23 port 42446 [preauth]
+Dec 09 17:41:44 vnic-2 sshd[154978]: Invalid user wzx from 154.83.17.226 port 46772
+Dec 09 17:41:44 vnic-2 sshd[154978]: Connection closed by invalid user wzx 154.83.17.226 port 46772 [preauth]
+Dec 09 17:41:46 vnic-2 sshd[154991]: Invalid user wzx from 154.83.17.226 port 57268
+Dec 09 17:41:46 vnic-2 sshd[154991]: Connection closed by invalid user wzx 154.83.17.226 port 57268 [preauth]
+Dec 09 17:44:59 vnic-2 sshd[154997]: Connection closed by authenticating user root 204.148.30.38 port 21836 [preauth]
+Dec 09 17:44:59 vnic-2 sshd[154999]: Connection closed by authenticating user root 204.148.30.38 port 30554 [preauth]
+Dec 09 17:54:55 vnic-2 sshd[155020]: Invalid user demo from 191.210.70.23 port 48715
+Dec 09 17:54:56 vnic-2 sshd[155020]: Connection closed by invalid user demo 191.210.70.23 port 48715 [preauth]
+Dec 09 17:55:03 vnic-2 sshd[155022]: Invalid user demo from 191.210.70.23 port 50266
+Dec 09 17:55:03 vnic-2 sshd[155022]: Connection closed by invalid user demo 191.210.70.23 port 50266 [preauth]
